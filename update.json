@@ -1,0 +1,6 @@
+{
+    "version": "1.0",
+    "build": 1,
+    "notes": "Initial Release of NexusM - Advanced Android Device Manager for macOS.\n\nKey Features:\n\n- Device Management: Seamless USB and Wireless ADB connectivity.\n- File Browser: Dual-pane interface with drag-and-drop transfer capabilities.\n- App Manager: Support for batch uninstallation, package disabling, and Split APK (APKS/XAPK) installation.\n- Tools & Utilities:\n  • Integrated Screen Mirroring (scrcpy)\n  • Screen Recording\n  • Payload Dumper (OTA firmware extraction)\n  • Fastboot Flasher (slot switching and partition flashing)\n- User Interface: Native macOS design compliant with system dark mode.\n- Performance: Optimized multithreaded architecture for responsive operations.",
+    "download_url": "https://github.com/paman7647/NexusM/releases/download/v1.0/NexusM_1.0.dmg"
+}
